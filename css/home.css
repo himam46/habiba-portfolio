@@ -1,0 +1,371 @@
+/* HOME view — static layout at 1440×1024 */
+
+#home {
+  position: relative;
+  width: 100%;
+  min-height: var(--viewport-height);
+  overflow-x: hidden;
+}
+
+/* Full-viewport gradient (extends beyond 1440px canvas) */
+.home-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml;utf8,<svg viewBox='0 0 1440 1024' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%25' width='100%25' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(-26.9 100.5 -141.33 -37.828 720 512)'><stop stop-color='rgba(19,63,50,1)' offset='0.33889'/><stop stop-color='rgba(30,101,80,1)' offset='0.72703'/><stop stop-color='rgba(40,132,104,1)' offset='0.89899'/><stop stop-color='rgba(50,165,131,1)' offset='1'/></radialGradient></defs></svg>");
+  background-size: 100% 100%;
+  background-position: center;
+}
+
+/* Noise sits ON TOP of all content — matches Figma Noise Overlay layer */
+.home-noise {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  background-image: url("../assets/noise-overlay.png");
+  background-repeat: repeat;
+  background-size: var(--noise-tile-size) var(--noise-tile-size);
+  background-position: top left;
+  opacity: var(--noise-opacity);
+}
+
+.home-canvas {
+  position: relative;
+  z-index: 1;
+  width: var(--viewport-width);
+  height: var(--viewport-height);
+  margin: 0 auto;
+}
+
+/* Scale down on narrow viewports */
+@media (max-width: 1439px) {
+  #home {
+    min-height: calc(100vw * var(--viewport-height) / var(--viewport-width));
+  }
+
+  .home-canvas {
+    transform: scale(calc(100vw / var(--viewport-width)));
+    transform-origin: top center;
+  }
+}
+
+/* ── Nav / Header links (exact Figma positions) ─────────── */
+
+.nav-header-links {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.nav-header-links__item,
+.nav-header-links__separator {
+  position: absolute;
+  top: 107px;
+  font-size: var(--text-32-size);
+  font-weight: var(--text-32-weight);
+  line-height: 49px;
+  letter-spacing: var(--text-32-letter-spacing);
+  color: var(--color-cream);
+  pointer-events: auto;
+}
+
+.nav-header-links__item--linkedin {
+  left: 111px;
+  width: 129px;
+  height: 49px;
+}
+
+.nav-header-links__separator {
+  left: 255px;
+  width: 18px;
+  height: 49px;
+  text-align: center;
+  pointer-events: none;
+}
+
+.nav-header-links__item--resume {
+  left: 287px;
+  width: 101px;
+  height: 49px;
+}
+
+.nav-header-links__item:hover {
+  opacity: 0.85;
+}
+
+/* ── Hero ────────────────────────────────────────────────── */
+
+.hero-home {
+  position: absolute;
+  top: 170px;
+  left: 297px;
+  width: 883px;
+  height: 610px;
+  z-index: 2;
+}
+
+.hero-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 693.393px;
+  height: 610px;
+}
+
+.hero-background__img {
+  width: 100%;
+  height: 100%;
+}
+
+/* Curved name — per-letter positions from Figma node 5005:398 */
+.hero-curved-name {
+  position: absolute;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-curved-name__letter {
+  position: absolute;
+  font-family: var(--font-curved-name);
+  font-size: var(--text-curved-name-size);
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-cream);
+  transform: translateY(-50%);
+  white-space: pre;
+}
+
+.hero-curved-name__letter[data-char="H"] {
+  left: 75.69px;
+  top: 205.92px;
+  transform: translateY(-50%) rotate(-22.33deg);
+}
+
+.hero-curved-name__letter[data-char="a"] {
+  left: 125.29px;
+  top: 191.15px;
+  transform: translateY(-50%) rotate(-18.52deg);
+}
+
+.hero-curved-name__letter[data-char="b"] {
+  left: 157.79px;
+  top: 181.7px;
+  transform: translateY(-50%) rotate(-16.2deg);
+}
+
+.hero-curved-name__letter[data-char="i"] {
+  left: 188.94px;
+  top: 175.63px;
+  transform: translateY(-50%) rotate(-14.71deg);
+}
+
+.hero-curved-name__letter[data-char="b2"] {
+  left: 202.26px;
+  top: 170.4px;
+  transform: translateY(-50%) rotate(-13.41deg);
+}
+
+.hero-curved-name__letter[data-char="a2"] {
+  left: 233.72px;
+  top: 163.47px;
+  transform: translateY(-50%) rotate(-11.61deg);
+}
+
+.hero-curved-name__letter--space {
+  left: 266.99px;
+  top: 157.33px;
+  transform: translateY(-50%) rotate(-9.87deg);
+  opacity: 0;
+}
+
+.hero-curved-name__letter[data-char="I"] {
+  left: 301.59px;
+  top: 150.78px;
+  transform: translateY(-50%) rotate(-7.72deg);
+}
+
+.hero-curved-name__letter[data-char="m"] {
+  left: 355.51px;
+  top: 145.06px;
+  transform: translateY(-50%) rotate(-5.2deg);
+}
+
+.hero-curved-name__letter[data-char="a3"] {
+  left: 404.57px;
+  top: 142.14px;
+  transform: translateY(-50%) rotate(-3.08deg);
+}
+
+.hero-curved-name__letter[data-char="m2"] {
+  left: 439.39px;
+  top: 140.76px;
+  transform: translateY(-50%) rotate(-0.76deg);
+}
+
+.hero-title {
+  position: absolute;
+  top: 262px;
+  left: 40px;
+  width: 607px;
+  height: 106px;
+  margin: 0;
+  font-family: var(--font-lekton);
+  font-size: var(--text-80-size);
+  font-weight: var(--text-80-weight);
+  line-height: var(--text-80-line-height);
+  letter-spacing: var(--text-80-letter-spacing);
+  text-align: center;
+  color: var(--color-cream);
+}
+
+.hero-supporting {
+  position: absolute;
+  top: 396px;
+  right: 0;
+  width: 461px;
+  height: 106px;
+  margin: 0;
+  font-family: var(--font-lekton);
+  font-size: var(--text-36-size);
+  font-weight: var(--text-36-weight);
+  line-height: var(--text-36-line-height);
+  letter-spacing: var(--text-36-letter-spacing);
+  text-align: right;
+  color: var(--color-cream);
+}
+
+/* ── Hero subline (bottom-right) ─────────────────────────── */
+
+.hero-subline {
+  position: absolute;
+  top: 850px;
+  right: 84px;
+  width: 868px;
+  z-index: 3;
+  font-family: var(--font-lekton);
+  font-size: var(--text-24-size);
+  font-weight: var(--text-24-weight);
+  line-height: var(--text-24-line-height);
+  letter-spacing: var(--text-24-letter-spacing);
+  text-align: right;
+  color: var(--color-cream);
+}
+
+.hero-subline p {
+  margin: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+/* ── Section pointers ────────────────────────────────────── */
+
+.section-pointer {
+  position: absolute;
+  z-index: 5;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: var(--color-cream);
+  font-family: var(--font-lekton);
+  font-size: var(--text-36-size);
+  font-weight: var(--text-36-weight);
+  line-height: var(--text-36-line-height);
+  letter-spacing: var(--text-36-letter-spacing);
+}
+
+.section-pointer:hover {
+  opacity: 0.85;
+}
+
+.section-pointer__label {
+  position: absolute;
+  top: 0;
+  height: 49px;
+  line-height: 49px;
+}
+
+.section-pointer__line {
+  position: absolute;
+  display: flex;
+  align-items: center;
+}
+
+.section-pointer__line img {
+  width: 319.006px;
+  height: auto;
+}
+
+.section-pointer__star {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ABOUT ME — Direction=Left (Figma: x:78, y:870) */
+.section-pointer--left {
+  left: 78px;
+  top: 870px;
+  bottom: auto;
+  width: var(--pointer-left-w);
+  height: var(--pointer-left-h);
+}
+
+.section-pointer--left .section-pointer__label {
+  right: 0;
+  width: max-content;
+  min-width: 152px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.section-pointer--left .section-pointer__star--about {
+  left: 0;
+  top: 23.43px;
+  width: 30.604px;
+  height: 28.354px;
+  transform: rotate(2.73deg) skewX(-0.04deg);
+}
+
+.section-pointer--left .section-pointer__line--about {
+  left: 10.88px;
+  top: 38.71px;
+  width: 319px;
+  height: 1.969px;
+  transform: rotate(0.35deg) skewX(-0.01deg);
+}
+
+/* PROJECTS — Direction=Right (x:1007, y:100) */
+.section-pointer--right {
+  left: 1007px;
+  top: 100px;
+  width: var(--pointer-right-w);
+  height: var(--pointer-right-h);
+}
+
+.section-pointer--right .section-pointer__label {
+  left: 0;
+  width: 152px;
+  text-align: left;
+}
+
+.section-pointer--right .section-pointer__line--projects {
+  left: 0;
+  top: 41px;
+  width: 319px;
+  height: 1.984px;
+  transform: rotate(0.36deg);
+}
+
+.section-pointer--right .section-pointer__star--projects {
+  left: 302.57px;
+  top: 27px;
+  width: 30.661px;
+  height: 28.625px;
+  transform: rotate(-2.88deg);
+}

@@ -1,0 +1,117 @@
+/**
+ * Design tokens — extracted from Figma (PORTFOLIO page)
+ * Source: https://www.figma.com/design/M7wKSt97BnayqTg6ifxYYT
+ */
+
+:root {
+  /* ── Layout ───────────────────────────────────────────── */
+  --viewport-width: 1440px;
+  --viewport-height: 1024px;
+  --nav-height: 109px;
+
+  /* ── Colours ──────────────────────────────────────────── */
+  --color-cream: #eff6d4;
+  --color-nav-bg: #133f32;
+  --color-scroll-stopper: #d9d9d9;
+
+  /* HOME background — radial gradient */
+  --gradient-home: radial-gradient(
+    ellipse at 50% 50%,
+    rgba(19, 63, 50, 1) 33.889%,
+    rgba(30, 101, 80, 1) 72.703%,
+    rgba(40, 132, 104, 1) 89.899%,
+    rgba(50, 165, 131, 1) 100%
+  );
+  /* Figma matrix: matrix(-26.9 100.5 -141.33 -37.828 720 512) — use SVG/CSS at build time */
+
+  /* PROJECTS background — linear gradient 178.538deg */
+  --gradient-projects: linear-gradient(
+    178.538deg,
+    rgb(19, 63, 50) 14.59%,
+    rgb(32, 106, 84) 51.914%,
+    rgb(50, 165, 131) 108.94%
+  );
+
+  /* ABOUT ME background — linear gradient 178.9deg */
+  --gradient-about: linear-gradient(
+    178.9deg,
+    rgb(19, 63, 50) 15.279%,
+    rgb(19, 64, 51) 49.232%,
+    rgb(50, 165, 131) 117.75%
+  );
+
+  /* ── Typography — families ────────────────────────────── */
+  --font-lekton: "Lekton", monospace;
+  --font-curved-name: "Liu Jian Mao Cao", cursive;
+
+  /* Text/Lekton styles from Figma */
+  --text-80-size: 80px;
+  --text-80-weight: 400;
+  --text-80-line-height: 1;
+  --text-80-letter-spacing: 0;
+
+  --text-36-size: 36px;
+  --text-36-weight: 400;
+  --text-36-weight-bold: 700;
+  --text-36-line-height: 1;
+  --text-36-letter-spacing: 0;
+
+  --text-32-size: 32px;
+  --text-32-weight: 400;
+  --text-32-line-height: 1;
+  --text-32-letter-spacing: 0;
+
+  --text-30-size: 30px;
+  --text-30-weight: 400;
+  --text-30-line-height: 1;
+
+  --text-24-size: 24px;
+  --text-24-weight: 400;
+  --text-24-weight-bold: 700;
+  --text-24-line-height: 1;
+  --text-24-letter-spacing: 0;
+
+  /* Curved name letters */
+  --text-curved-name-size: 77.085px;
+
+  /* ── Spacing (from Auto Layout stacks) ───────────────── */
+  --gap-section: 45px;
+  --gap-heading-copy: 10px;
+  --gap-list-block: 14px;
+  --gap-skills-heading-grid: 33px;
+  --gap-skill-grid-x: 26px;
+  --gap-skill-grid-y: 29px;
+  --gap-scroll-content: 10px;
+
+  /* ── Components ───────────────────────────────────────── */
+  --card-border-radius: 63px;
+  --card-border-width: 1px;
+  --card-border-color: var(--color-cream);
+  --card-project-size: 390px;
+  --card-skill-size: 573px;
+
+  --noise-opacity: 0.12;
+  --noise-tile-size: 1024px;
+
+  --card-hover-image-opacity: 0.6;
+
+  /* Nav/Bar link positions (from Figma, 1440px frame) */
+  --nav-home-x: 95px;
+  --nav-linkedin-x: 1110px;
+  --nav-resume-x: 1280px;
+  --nav-link-y: 43px;
+  --nav-home-circle-x: 40px;
+  --nav-home-circle-y: 18px;
+  --nav-home-circle-w: 161.416px;
+  --nav-home-circle-h: 73px;
+
+  /* Section pointer dimensions */
+  --pointer-left-w: 329.883px;
+  --pointer-left-h: 51.779px;
+  --pointer-right-w: 333.231px;
+  --pointer-right-h: 55.625px;
+
+  /* Title/Decorative Frame */
+  --title-frame-w: 607px;
+  --title-frame-h: 212.679px;
+}

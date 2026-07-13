@@ -1,0 +1,77 @@
+/* PROJECTS view — Phase 2 (static layout at 1440×1024) */
+
+#projects {
+  position: relative;
+  width: 100%;
+  min-height: var(--viewport-height);
+  overflow-x: hidden;
+}
+
+.projects-backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: var(--gradient-projects);
+}
+
+.projects-noise {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  background-image: url("../assets/noise-overlay.png");
+  background-repeat: repeat;
+  background-size: var(--noise-tile-size) var(--noise-tile-size);
+  background-position: top left;
+  opacity: var(--noise-opacity);
+}
+
+.projects-canvas {
+  position: relative;
+  z-index: 1;
+  width: var(--viewport-width);
+  max-width: 100%;
+  height: var(--viewport-height);
+  margin: 0 auto;
+}
+
+@media (max-width: 1439px) {
+  #projects {
+    min-height: calc(100vw * var(--viewport-height) / var(--viewport-width));
+  }
+
+  .projects-canvas {
+    transform: scale(calc(100vw / var(--viewport-width)));
+    transform-origin: top center;
+  }
+}
+
+/* ── PROJECTS layout positions (Figma node 5005:366) ───── */
+
+#projects .title-decorative {
+  left: 433px;
+  top: 110px;
+}
+
+#projects .card-project--nokia {
+  left: 80px;
+  top: 350px;
+}
+
+#projects .card-project--digital-twin {
+  left: 526px;
+  top: 350px;
+}
+
+#projects .card-project--audio {
+  left: 972px;
+  top: 350px;
+}
+
+#projects .section-pointer--left {
+  left: 79px;
+  top: 908px;
+  width: var(--pointer-left-w);
+  height: var(--pointer-left-h);
+}

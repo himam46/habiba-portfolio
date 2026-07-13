@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-route="home">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habiba Imam — UX Researcher</title>
+    <script>
+      (function () {
+        var hash = location.hash.replace(/^#/, "");
+        var route =
+          hash === "projects" || hash === "about" || hash === "home"
+            ? hash
+            : "home";
+        document.documentElement.dataset.route = route;
+      })();
+    </script>
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/projects.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/transitions.css" />
+  </head>
+  <body>
+    <section id="home" class="view view--active" aria-hidden="false">
+      <div class="home-backdrop" aria-hidden="true"></div>
+      <div class="home-canvas">
+        <!-- Nav/Header Links -->
+        <nav class="nav-header-links" aria-label="External links">
+          <a
+            class="nav-header-links__item nav-header-links__item--linkedin"
+            href="https://www.linkedin.com/in/habiba-i-17aa99289/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Linkedin</a
+          >
+          <span class="nav-header-links__separator" aria-hidden="true">|</span>
+          <a
+            class="nav-header-links__item nav-header-links__item--resume"
+            href="assets/resume-habiba-imam.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Resume</a
+          >
+        </nav>
+
+        <!-- Hero -->
+        <div class="hero-home">
+          <div class="hero-background">
+            <img
+              src="assets/hero-background.svg"
+              alt=""
+              width="693"
+              height="610"
+              class="hero-background__img"
+            />
+          </div>
+
+          <h1 class="hero-curved-name" aria-label="Habiba Imam">
+            <span class="hero-curved-name__letter" data-char="H">H</span>
+            <span class="hero-curved-name__letter" data-char="a">a</span>
+            <span class="hero-curved-name__letter" data-char="b">b</span>
+            <span class="hero-curved-name__letter" data-char="i">i</span>
+            <span class="hero-curved-name__letter" data-char="b2">b</span>
+            <span class="hero-curved-name__letter" data-char="a2">a</span>
+            <span class="hero-curved-name__letter hero-curved-name__letter--space" data-char=" " aria-hidden="true">&nbsp;</span>
+            <span class="hero-curved-name__letter" data-char="I">I</span>
+            <span class="hero-curved-name__letter" data-char="m">m</span>
+            <span class="hero-curved-name__letter" data-char="a3">a</span>
+            <span class="hero-curved-name__letter" data-char="m2">m</span>
+          </h1>
+
+          <p class="hero-title">UX RESEARCHER</p>
+
+          <p class="hero-supporting">
+            I'm passionate about understanding how users think
+          </p>
+        </div>
+
+        <!-- Bottom-right subline -->
+        <div class="hero-subline">
+          <p>I'm currently a UXR Intern @ Nokia</p>
+          <p>+</p>
+          <p>a Master's student in HCI @ Carleton University</p>
+        </div>
+
+        <!-- Section pointer: ABOUT ME (bottom-left) -->
+        <a
+          href="#about"
+          class="section-pointer section-pointer--left"
+          data-nav="about"
+          aria-label="Go to About Me"
+        >
+          <span class="section-pointer__star section-pointer__star--about" aria-hidden="true">
+            <img src="assets/about-me-star.svg" alt="" width="30" height="27" />
+          </span>
+          <span class="section-pointer__line section-pointer__line--about" aria-hidden="true">
+            <img src="assets/about-me-line.svg" alt="" width="319" height="2" />
+          </span>
+          <span class="section-pointer__label">ABOUT ME</span>
+        </a>
+
+        <!-- Section pointer: PROJECTS (top-right) -->
+        <a
+          href="#projects"
+          class="section-pointer section-pointer--right"
+          data-nav="projects"
+          aria-label="Go to Projects"
+        >
+          <span class="section-pointer__label">PROJECTS</span>
+          <span class="section-pointer__line section-pointer__line--projects" aria-hidden="true">
+            <img src="assets/projects-line.svg" alt="" width="319" height="2" />
+          </span>
+          <span class="section-pointer__star section-pointer__star--projects" aria-hidden="true">
+            <img src="assets/projects-star.svg" alt="" width="30" height="28" />
+          </span>
+        </a>
+      </div>
+      <div class="home-noise" aria-hidden="true"></div>
+    </section>
+
+    <section id="projects" class="view" aria-hidden="true">
+      <div class="projects-backdrop" aria-hidden="true"></div>
+      <div class="projects-canvas">
+        <!-- Nav/Bar — Active link=HOME -->
+        <nav class="nav-bar" aria-label="Main navigation">
+          <div class="nav-bar__inner">
+            <a class="nav-bar__home-circle" href="#" data-nav="home" aria-label="Home">
+              <img
+                class="nav-bar__home-circle-img"
+                src="assets/nav-home-circle.svg"
+                alt=""
+                width="162"
+                height="73"
+              />
+            </a>
+            <button type="button" class="nav-bar__link nav-bar__link--home" data-nav="home">
+              HOME
+            </button>
+            <a
+              class="nav-bar__link nav-bar__link--linkedin"
+              href="https://www.linkedin.com/in/habiba-i-17aa99289/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Linkedin</a
+            >
+            <a
+              class="nav-bar__link nav-bar__link--resume"
+              href="assets/resume-habiba-imam.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Resume</a
+            >
+          </div>
+        </nav>
+
+        <!-- Title / Decorative Frame -->
+        <div class="title-decorative">
+          <h1 class="title-decorative__heading">PROJECTS</h1>
+          <span class="title-decorative__oval-wrap" aria-hidden="true">
+            <img src="assets/title-oval.svg" alt="" width="454" height="144" />
+          </span>
+          <span class="title-decorative__star title-decorative__star--bottom" aria-hidden="true">
+            <img src="assets/title-star-bottom.svg" alt="" width="30" height="28" />
+          </span>
+          <span class="title-decorative__star title-decorative__star--top" aria-hidden="true">
+            <img src="assets/title-star-top.svg" alt="" width="30" height="28" />
+          </span>
+        </div>
+
+        <!-- Project cards -->
+        <a
+          class="card-project card-project--nokia"
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Nokia Design System — project case study"
+        >
+          <span class="card-project__border">
+            <img
+              class="card-project__hover-img"
+              src="assets/card-hover-nokia-design-system.png"
+              alt=""
+            />
+          </span>
+          <span class="card-project__title">Nokia Design System</span>
+          <span class="card-project__year">2026</span>
+          <span class="card-project__tag">UXR</span>
+        </a>
+
+        <a
+          class="card-project card-project--digital-twin"
+          href="https://www.notion.so/habibai/Nokia-Digital-Twin-25-12-Usability-Test-UXR-34b7f4957dfb80ccae7bd0526b2b7e52?source=copy_link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Nokia Digital Twin — project case study"
+        >
+          <span class="card-project__border">
+            <img
+              class="card-project__hover-img"
+              src="assets/card-hover-digital-twin.png"
+              alt=""
+            />
+          </span>
+          <span class="card-project__title">Nokia Digital Twin</span>
+          <span class="card-project__year">2026</span>
+          <span class="card-project__tag">UXR</span>
+        </a>
+
+        <a
+          class="card-project card-project--audio"
+          href="https://www.notion.so/habibai/I-Can-Play-It-With-My-Eyes-Closed-Exploring-Design-Considerations-for-Audio-and-Haptic-Based-Games--2467f4957dfb80fe9d94c9eb6fe2e138?v=fdb7abf73040485197005b719931a39d&source=copy_link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Audio and Haptic Games — project case study"
+        >
+          <span class="card-project__border">
+            <img
+              class="card-project__hover-img"
+              src="assets/card-hover-audio-haptic.png"
+              alt=""
+            />
+          </span>
+          <span class="card-project__title">Audio &amp; Haptic Games</span>
+          <span class="card-project__year">2025</span>
+          <span class="card-project__tag">HCI</span>
+        </a>
+
+        <!-- Section pointer: ABOUT ME (bottom-left) -->
+        <a
+          href="#about"
+          class="section-pointer section-pointer--left"
+          data-nav="about"
+          aria-label="Go to About Me"
+        >
+          <span class="section-pointer__star section-pointer__star--about" aria-hidden="true">
+            <img src="assets/about-me-star.svg" alt="" width="30" height="27" />
+          </span>
+          <span class="section-pointer__line section-pointer__line--about" aria-hidden="true">
+            <img src="assets/about-me-line.svg" alt="" width="319" height="2" />
+          </span>
+          <span class="section-pointer__label">ABOUT ME</span>
+        </a>
+      </div>
+      <div class="projects-noise" aria-hidden="true"></div>
+    </section>
+    <section id="about" class="view" aria-hidden="true">
+      <div class="about-backdrop" aria-hidden="true"></div>
+      <div class="about-noise" aria-hidden="true"></div>
+      <div class="about-canvas">
+        <nav class="nav-bar" aria-label="Main navigation">
+          <div class="nav-bar__inner">
+            <a class="nav-bar__home-circle" href="#" data-nav="home" aria-label="Home">
+              <img
+                class="nav-bar__home-circle-img"
+                src="assets/nav-home-circle.svg"
+                alt=""
+                width="162"
+                height="73"
+              />
+            </a>
+            <button type="button" class="nav-bar__link nav-bar__link--home" data-nav="home">
+              HOME
+            </button>
+            <a
+              class="nav-bar__link nav-bar__link--linkedin"
+              href="https://www.linkedin.com/in/habiba-i-17aa99289/"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Linkedin</a
+            >
+            <a
+              class="nav-bar__link nav-bar__link--resume"
+              href="assets/resume-habiba-imam.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Resume</a
+            >
+          </div>
+        </nav>
+
+        <header class="about-hero">
+          <div class="title-decorative">
+            <h1 class="title-decorative__heading">ABOUT ME</h1>
+            <span class="title-decorative__oval-wrap" aria-hidden="true">
+              <img src="assets/title-oval.svg" alt="" width="454" height="144" />
+            </span>
+            <span class="title-decorative__star title-decorative__star--bottom" aria-hidden="true">
+              <img src="assets/title-star-bottom.svg" alt="" width="30" height="28" />
+            </span>
+            <span class="title-decorative__star title-decorative__star--top" aria-hidden="true">
+              <img src="assets/title-star-top.svg" alt="" width="30" height="28" />
+            </span>
+          </div>
+
+          <a
+            href="#projects"
+            class="section-pointer section-pointer--right"
+            data-nav="projects"
+            aria-label="Go to Projects"
+          >
+            <span class="section-pointer__label">PROJECTS</span>
+            <span class="section-pointer__line section-pointer__line--projects" aria-hidden="true">
+              <img src="assets/projects-line.svg" alt="" width="319" height="2" />
+            </span>
+            <span class="section-pointer__star section-pointer__star--projects" aria-hidden="true">
+              <img src="assets/projects-star.svg" alt="" width="30" height="28" />
+            </span>
+          </a>
+        </header>
+
+        <button type="button" class="scroll-hint" aria-label="Scroll down">
+          <span class="scroll-hint__glyph" aria-hidden="true">↓</span>
+        </button>
+
+        <div class="about-scroll-content">
+          <section class="about-block">
+            <h2 class="about-section-heading">SOME RECENT ACCOMPLISHMENTS</h2>
+            <ul class="about-list">
+              <li>
+                Presented my full paper at the ACM Conversational User Interfaces (CUI) conference 2026 in
+                Bremen, Germany
+              </li>
+              <li>Finished my 8-month UXR internship at Nokia</li>
+              <li>
+                Awarded the Ontario Graduate Scholarship; merit-based scholarship valued at $15,000 awarded
+                to Ontario's best graduate students in all disciplines of academic study
+              </li>
+            </ul>
+          </section>
+
+          <section class="about-block">
+            <h2 class="about-section-heading">WHO AM I?</h2>
+            <p class="about-body">
+              With a background in cognitive psychology and human-computer interaction, I love uncovering what
+              people think, feel, and need through the research process. I bring that curiosity to creating
+              digital experiences that are intuitive, inclusive, and genuinely useful, helping people leverage
+              technology to improve their lives. Research aside, I'm passionate about the arts! I write and
+              perform music, and am a lover of movies, books, and games.
+            </p>
+          </section>
+
+          <section class="about-block about-block--skills">
+            <h2 class="about-section-heading">WHAT I BRING TO THE TABLE</h2>
+            <div class="about-skill-grid">
+              <article class="card-skill">
+                <h3 class="card-skill__title">Research Methods</h3>
+                <ul>
+                  <li>Usability Testing (moderated)</li>
+                  <li>User Interviews</li>
+                  <li>Survey Design</li>
+                  <li>Card Sorting</li>
+                  <li>Tree Testing</li>
+                  <li>Diary Studies</li>
+                </ul>
+                <h3 class="card-skill__title">Study Execution</h3>
+                <ul>
+                  <li>Experimental Design (controlled studies, Wizard-of-Oz setups)</li>
+                  <li>Research Planning &amp; Protocol Design</li>
+                  <li>Participant Management &amp; Study Facilitation</li>
+                </ul>
+              </article>
+
+              <article class="card-skill">
+                <h3 class="card-skill__title">Mixed-Methods Analysis</h3>
+                <ul>
+                  <li>
+                    Quantitative
+                    <ul>
+                      <li>Statistical Analysis</li>
+                      <li>Data Visualization</li>
+                    </ul>
+                  </li>
+                  <li>
+                    Qualitative
+                    <ul>
+                      <li>Thematic Analysis</li>
+                    </ul>
+                  </li>
+                </ul>
+                <h3 class="card-skill__title">UX &amp; HCI Foundations</h3>
+                <ul>
+                  <li>Mental Models</li>
+                  <li>Cognitive Load</li>
+                  <li>Heuristic Evaluations</li>
+                  <li>Accessible Design</li>
+                </ul>
+              </article>
+
+              <article class="card-skill">
+                <h3 class="card-skill__title">Metrics</h3>
+                <ul>
+                  <li>System Usability Scale (SUS)</li>
+                  <li>NASA Task Load Index (TLX)</li>
+                  <li>Net Promoter Score (NPS)</li>
+                </ul>
+                <h3 class="card-skill__title">Communication &amp; Strategy</h3>
+                <ul>
+                  <li>Report Writing</li>
+                  <li>Stakeholder Communication</li>
+                  <li>Persona Development</li>
+                </ul>
+              </article>
+
+              <article class="card-skill">
+                <h3 class="card-skill__title">Tools &amp; Technologies</h3>
+                <ul>
+                  <li>Qualtrics</li>
+                  <li>Python</li>
+                  <li>R</li>
+                  <li>Cursor</li>
+                  <li>Figma</li>
+                  <li>HTML/CSS</li>
+                  <li>JavaScript</li>
+                  <li>Excel</li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="about-block">
+            <h2 class="about-section-heading">THINGS I'VE DONE</h2>
+            <ul class="about-list">
+              <li>Nokia — User Experience Researcher</li>
+              <li>Carleton University Matcha Lab — Research Assistant</li>
+              <li>Carleton University School of Information Technology — Teaching Assistant</li>
+              <li>IAESC — Education Policy Advisor</li>
+              <li>eCampus Ontario — Research Assistant</li>
+              <li>Axcessiom Technologies — User Experience Researcher</li>
+              <li>hEr VOLUTION — Python and Java Script Instructor</li>
+              <li>McMaster University Auditory Development Lab — Research Assistant</li>
+              <li>McMaster University NeuroArts Lab — Research Assistant</li>
+            </ul>
+          </section>
+
+          <section class="about-block">
+            <h2 class="about-section-heading">EDUCATION</h2>
+            <ul class="about-list">
+              <li>Carleton University — Master of Human-Computer Interaction (MHCI)</li>
+            </ul>
+            <ul class="about-list">
+              <li>McMaster University — Honours Bachelor of Psychology, Neuroscience and Behaviour (BSc)</li>
+            </ul>
+          </section>
+
+          <div class="scroll-stopper" id="about-scroll-stopper" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/animations.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

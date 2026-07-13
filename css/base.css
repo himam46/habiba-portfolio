@@ -1,0 +1,70 @@
+/**
+ * Base styles — fonts and resets (Phase 0)
+ * UI layout comes in Phases 1–3.
+ */
+
+@import url("https://fonts.googleapis.com/css2?family=Lekton:ital,wght@0,400;0,700;1,400&family=Liu+Jian+Mao+Cao&display=swap");
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-lekton);
+  color: var(--color-cream);
+  background: rgb(19, 63, 50);
+  overflow-x: hidden;
+}
+
+/* View visibility */
+.view {
+  display: none;
+  position: relative;
+  width: 100%;
+  min-height: var(--viewport-height);
+}
+
+.view.view--active {
+  display: block;
+}
+
+/* Hash routes — override active class when URL has #projects or #about */
+html[data-route="projects"] #home,
+html[data-route="about"] #home {
+  display: none !important;
+}
+
+html[data-route="home"] #home,
+html[data-route="projects"] #projects,
+html[data-route="about"] #about {
+  display: block !important;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
